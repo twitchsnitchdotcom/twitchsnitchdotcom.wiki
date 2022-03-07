@@ -10,3 +10,6 @@ Ill go with:
 
 Monolithic app, Neo4J option, React UI and OAuth/Okta.  This will take quite a while to fully set up but once deployed it has the ability to be easily extended to meet the needs of a small company server.
 
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+https://coder.com/docs/code-server/latest/guide#using-lets-encrypt-with-caddy
