@@ -12,4 +12,15 @@ Monolithic app, Neo4J option, React UI and OAuth/Okta.  This will take quite a w
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
+Install Codeserver, 
 https://coder.com/docs/code-server/latest/guide#using-lets-encrypt-with-caddy
+
+When code-server starts up, it creates a default config file in ~/.config/code-server/config.yaml:
+
+NVM https://tecadmin.net/how-to-install-nvm-on-ubuntu-18-04/
+nvm install 16.14.0
+Default JDK:  sudo apt-get install default-jdk
+
+Install docker compose with https://docs.azuracast.com/en/getting-started/installation/docker
+
+
